@@ -1,7 +1,10 @@
 
 
-DETAILED PROBLEM STATEMENT & REQUIREMENTS
+Consolidated Models for 4 Projects which has been given as program for ML
 
-Implement a supervised classification model on the Iris or Wine dataset. Handle feature scaling (StandardScaler), train/test dataset splitting (80/20), 
-train Logistic Regression and Decision Tree models,
-and benchmark classification accuracy, precision, recall, and F1-score.
+all projects has been loaded in each folder 
+
+projects tools required include following
+-Python ,Scikit-Learn (LinearRegression,Ridge,Lasso),Pandas ,Seaborn/Matplotlib
+-GridSearchCV
+-Random Forest ,SMOTE (imbalance-Learn),ROC-AUC
