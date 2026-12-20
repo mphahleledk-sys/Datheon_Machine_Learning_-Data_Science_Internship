@@ -1,6 +1,6 @@
 
 
-Consolidated Models for 4 Projects which has been given as program for ML & DS
+Consolidated Models for 4 Projects which has been given as program for ML & DS Internship
 
 all projects has been loaded  
 
